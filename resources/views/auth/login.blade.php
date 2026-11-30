@@ -16,10 +16,7 @@
   <main class="auth-page">
     <div class="container">
 
-      <section class="auth-card">
-        <div class="auth-intro">
-          <div class="auth-intro__logo"><img src="{{ asset('assets/images/logo.png') }}" alt=""></div>
-        </div>
+      <section class="auth-card">       
         <nav class="auth-tabs" aria-label="نوع النموذج">
           <a href="{{ route('login') }}" class="is-active">تسجيل الدخول</a>
           <a href="{{ route('register') }}">إنشاء حساب</a>

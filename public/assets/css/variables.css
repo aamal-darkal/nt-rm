@@ -3,32 +3,33 @@
    ========== */
 
 :root {
-  /* الألوان الأساسية */
-  --color-primary: #1b7a6e;
-  --color-primary-dark: #0f5f55;
-  --color-primary-soft: #e4f2ef;
-  --color-primary-softer: #f0f8f5;
-  --color-accent: #f2a541;
-  --gradient-primary: linear-gradient(135deg, #1b7a6e 0%, #2a9d8a 100%);
+  /* الألوان الأساسية مستوحاة من اللوحة الزيتونية والبيج */
+  --color-primary: #a5a476;
+  /* --color-primary: #5b5a32; */
+  --color-primary-dark: #3f4021;
+  --color-primary-soft: #e8e3cf;
+  --color-primary-softer: #f1eddf;
+  --color-accent: #b79b70;
+  --gradient-primary: linear-gradient(135deg, #5b5a32 0%, #a5a476 100%);
 
   /* ألوان أنواع العمليات */
-  --color-rent-bg: #f3ece0;
-  --color-rent-text: #3d3428;
-  --color-exchange-bg: #2f6fb5;
+  --color-rent-bg: #dfd2b5;
+  --color-rent-text: #51462f;
+  --color-exchange-bg: #77704a;
 
   /* الخلفيات والنصوص */
-  --color-bg: #fffbf3;
-  --color-surface: #ffffff;
-  --color-muted-bg: #f6f3f2;
-  --color-border: #ece7e1;
-  --color-text: #1f2523;
-  --color-text-soft: #4b5350;
-  --color-text-muted: #8a908d;
-  --color-danger: #d64545;
-  --color-star: #f5a623;
+  --color-bg: #d4c4a4;
+  --color-surface: #f8f4e8;
+  --color-muted-bg: #ebe3d2;
+  --color-border: #cfc2a8;
+  --color-text: #302f22;
+  --color-text-soft: #686650;
+  --color-text-muted: #918b75;
+  --color-danger: #a84d3d;
+  --color-star: #b79b70;
 
   /* الخط */
-  --font-main: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-main: "Tajawal", "Segoe UI", Tahoma, Arial, sans-serif;
 
   /* الزوايا */
   --radius-sm: 8px;
@@ -37,9 +38,9 @@
   --radius-pill: 999px;
 
   /* الظلال */
-  --shadow-sm: 0 1px 3px rgba(31, 37, 35, 0.06);
-  --shadow-md: 0 6px 20px rgba(31, 37, 35, 0.08);
-  --shadow-lg: 0 18px 40px rgba(27, 122, 110, 0.16);
+  --shadow-sm: 0 1px 3px rgba(63, 64, 33, 0.08);
+  --shadow-md: 0 8px 24px rgba(63, 64, 33, 0.11);
+  --shadow-lg: 0 20px 44px rgba(63, 64, 33, 0.18);
 
   /* الأبعاد */
   --container: 1216px;

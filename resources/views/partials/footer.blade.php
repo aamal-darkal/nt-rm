@@ -5,7 +5,7 @@
         <div class="site-footer__about">
           <a href="{{ route('home') }}" class="brand">
             <img src="{{ asset('assets/images/logo.png') }}" alt="">
-            <span>غرضك قريب</span>
+            <span>لقطة</span>
           </a>
           <p>منصتك المحلية للبيع، التبادل والتأجير بكل سهولة وأمان في حيك ومحيطك</p>
         </div>
@@ -18,7 +18,7 @@
         </nav>
       </div>
       <div class="site-footer__bottom">
-        <span>جميع الحقوق محفوظة © 2026 غرضك قريب</span>
+        <span>جميع الحقوق محفوظة © 2026 لقطة</span>
         <span>بيع وتبادل وتأجير بين الجيران</span>
       </div>
     </div>

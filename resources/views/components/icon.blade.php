@@ -63,6 +63,17 @@
   @case('menu')<line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/>@break
   @case('crosshair')<circle cx="12" cy="12" r="10"/><line x1="22" x2="18" y1="12" y2="12"/><line x1="6" x2="2" y1="12" y2="12"/><line x1="12" x2="12" y1="6" y2="2"/><line x1="12" x2="12" y1="22" y2="18"/>@break
   @case('folder')<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>@break
+  @case('laptop')<rect width="18" height="12" x="3" y="4" rx="2"/><path d="M2 20h20"/>@break
+  @case('smartphone')<rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/>@break
+  @case('washing-machine')<rect width="18" height="20" x="3" y="2" rx="2"/><circle cx="12" cy="13" r="5"/>@break
+  @case('armchair')<path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M2 14v4h20v-4a3 3 0 0 0-6 0v2H8v-2a3 3 0 0 0-6 0Z"/>@break
+  @case('shirt')<path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.6l1.1 3.29a2 2 0 0 0 2.53 1.29L8 10v12h8V10l2.09.64a2 2 0 0 0 2.53-1.29l1.1-3.29a2 2 0 0 0-1.34-2.6Z"/>@break
+  @case('book-open')<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V5h6a4 4 0 0 1 4 4v13a4 4 0 0 0-4-4H3Z"/><path d="M21 18a1 1 0 0 0 1-1V5h-6a4 4 0 0 0-4 4v13a4 4 0 0 1 4-4h5Z"/>@break
+  @case('wrench')<path d="M14.7 6.3a4 4 0 0 0-5-5l2.1 2.1-2.8 2.8-2.1-2.1a4 4 0 0 0 5 5l7.4 7.4a2 2 0 0 0 2.8-2.8Z"/>@break
+  @case('tent')<path d="m3 20 9-16 9 16Z"/><path d="M12 4v16"/><path d="m8 20 4-7 4 7"/>@break
+  @case('baby')<circle cx="12" cy="12" r="9"/><circle cx="12" cy="4" r="2"/><path d="M9 13h.01"/><path d="M15 13h.01"/><path d="M10 16c1 .7 3 .7 4 0"/>@break
+  @case('bicycle')<circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6h2l2 11.5"/><path d="m5.5 17.5 5-6 4 6H5.5Z"/><path d="m10.5 11.5 4-5.5"/>@break
+  @case('guitar')<circle cx="12" cy="14" r="4"/><path d="M11.4 12.6 17.5 6.5a2.12 2.12 0 0 1 3 3l-6.1 6.1"/><path d="M8.5 17.5 5 21l-2-2 3.5-3.5"/>@break
   @default<circle cx="12" cy="12" r="10"/>
 @endswitch
 </svg>

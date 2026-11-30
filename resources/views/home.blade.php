@@ -2,10 +2,10 @@
 @extends('layouts.site')
 
 @section('title', 'الرئيسية')
-@section('description', 'غرضك قريب: منصة محلية للبيع والتبادل والتأجير بين الجيران')
+@section('description', 'لقطة: منصة محلية للبيع والتبادل والتأجير بين الجيران')
 
 @push('styles')
-  <link rel="stylesheet" href="{{ asset('assets/css/home.css') }}">
+  <link rel="stylesheet" href="{{ asset('assets/css/home.css') }}?v=20261130">
   <!-- مكتبة AOS للحركة -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
 @endpush
@@ -14,61 +14,79 @@
   <main>
     <!-- القسم الترحيبي + البحث -->
     <section class="hero">
-      <!-- صور طايرة للزينة على الجانبين -->
-      <img class="hero__float hero__float--right" src="{{ asset('assets/images/items/coffee.jpg') }}" alt="" aria-hidden="true">
-      <img class="hero__float hero__float--left" src="{{ asset('assets/images/items/helmet.jpg') }}" alt="" aria-hidden="true">
-      <img class="hero__float hero__float--left-small" src="{{ asset('assets/images/items/camera.jpg') }}" alt="" aria-hidden="true">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__title" data-aos="fade-up">فرصتك بين إيديك</h1>
+          <p class="hero__subtitle" data-aos="fade-up" data-aos-delay="200">اكتشف أغراضاً مميزة بالقرب منك، للبيع أو التبادل أو التأجير، واستفد من فرص جديدة لإعادة الاستخدام</p>
 
-      <div class="container">
-        <h1 class="hero__title" data-aos="fade-up">غرضك <span class="highlight">قريب</span> منك</h1>
-        <p class="hero__subtitle" data-aos="fade-up" data-aos-delay="200">تصفح الأغراض المستعملة المعروضة للبيع أو التبادل أو التأجير في حيك مباشرة</p>
-
-        {{-- البحث بيفتح صفحة نتائج البحث --}}
-        <form class="search-box" method="GET" action="{{ route('search') }}" role="search" data-aos="fade-up" data-aos-delay="400">
-          <div class="search-field search-field--keyword">
-            <x-icon name="search" />
-            <label for="search-keyword" class="sr-only">عن ماذا تبحث؟</label>
-            <input type="search" id="search-keyword" name="q" placeholder="عن ماذا تبحث؟ مثال: دراجة، خيمة" autocomplete="off">
-          </div>
-
-          <div class="search-field search-field--area">
-            <x-icon name="map-pin" />
-            <div class="search-field__stack">
-              <label for="search-area">ابحث بالقرب من</label>
-              <input type="text" id="search-area" value="{{ $center['label'] }}" readonly>
+          <form class="search-box" method="GET" action="{{ route('search') }}" role="search" data-aos="fade-up" data-aos-delay="400">
+            <div class="search-field search-field--keyword">
+              <x-icon name="search" />
+              <label for="search-keyword" class="sr-only">عن ماذا تبحث؟</label>
+              <input type="search" id="search-keyword" name="q" placeholder="ماذا تريد أن تجد؟" autocomplete="off">
             </div>
-          </div>
 
-          <button type="submit" class="btn btn--primary"><x-icon name="search" />بحث</button>
+            <div class="search-field search-field--area">
+              <x-icon name="map-pin" />
+              <div class="search-field__stack">
+                <label for="search-area">ابحث بالقرب من</label>
+                <input type="text" id="search-area" value="{{ $center['label'] }}" readonly>
+              </div>
+            </div>
 
-          {{-- نوع العملية (اختياري) --}}
-          <div class="deal-filter">
-            <span>نوع العملية (اختياري):</span>
-            <label class="chip chip--check"><input type="checkbox" name="types[]" value="sale">بيع</label>
-            <label class="chip chip--check"><input type="checkbox" name="types[]" value="exchange">تبادل</label>
-            <label class="chip chip--check"><input type="checkbox" name="types[]" value="rent">تأجير</label>
-          </div>
-        </form>
+            <button type="submit" class="btn btn--primary"><x-icon name="search" />ابحث الآن</button>
 
-        <ul class="hero__features">
-          <li><x-icon name="users" />تعامل مباشر مع جيرانك</li>
-          <li><x-icon name="lock" />موقعك تقريبي ليحمي خصوصيتك</li>
-          <li><x-icon name="star" />تقييمات من المجتمع المحلي</li>
-        </ul>
+            <div class="deal-filter">
+              <span>أظهر لي:</span>
+              <label class="chip chip--check"><input type="checkbox" name="types[]" value="sale">للبيع</label>
+              <label class="chip chip--check"><input type="checkbox" name="types[]" value="exchange">للتبادل</label>
+              <label class="chip chip--check"><input type="checkbox" name="types[]" value="rent">للتأجير</label>
+            </div>
+          </form>
+
+          <ul class="hero__features">
+            <li><x-icon name="users" />تواصل مباشر مع الجيران</li>
+            <li><x-icon name="lock" />موقع تقريبي محفوظ</li>
+            <li><x-icon name="star" />تقييمات موثوقة</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__shape hero__shape--olive"></div>
+          <div class="hero__shape hero__shape--beige"></div>
+          <img class="hero__float hero__float--right" src="{{ asset('assets/images/items/coffee.jpg') }}" alt="">
+          <img class="hero__float hero__float--left" src="{{ asset('assets/images/items/helmet.jpg') }}" alt="">
+          <img class="hero__float hero__float--left-small" src="{{ asset('assets/images/items/camera.jpg') }}" alt="">
+        </div>
       </div>
     </section>
 
     <div class="container">
       <!-- التصنيفات -->
       <section class="section section--first" id="categories-section">
-        <div class="section-head" data-aos="fade-up">
+        <div class="section-head" >
           <h2 class="section-title section-title--sm">استكشف حسب التصنيف</h2>
           <a href="{{ route('search') }}" class="link">عرض الكل <x-icon name="chevron-left" /></a>
         </div>
         <div class="categories">
           @foreach ($categories as $category)
             <a class="category-card" href="{{ route('search', ['category' => $category->id]) }}">
-              <span class="category-card__icon category-card__icon--emoji">{{ $category->iconLabel() }}</span>
+              <span class="category-card__icon">
+                @switch($category->category_name)
+                  @case('إلكترونيات')<x-icon name="laptop" />@break
+                  @case('هواتف وأجهزة لوحية')<x-icon name="smartphone" />@break
+                  @case('أجهزة منزلية')<x-icon name="washing-machine" />@break
+                  @case('أثاث')<x-icon name="armchair" />@break
+                  @case('ملابس وأحذية')<x-icon name="shirt" />@break
+                  @case('كتب وقرطاسية')<x-icon name="book-open" />@break
+                  @case('أدوات وعدد')<x-icon name="wrench" />@break
+                  @case('رياضة ورحلات')<x-icon name="tent" />@break
+                  @case('مستلزمات أطفال')<x-icon name="baby" />@break
+                  @case('دراجات ومركبات')<x-icon name="bicycle" />@break
+                  @case('آلات موسيقية')<x-icon name="guitar" />@break
+                  @default<x-icon name="package" />
+                @endswitch
+              </span>
               <span>{{ $category->category_name }}</span>
             </a>
           @endforeach
@@ -117,33 +135,39 @@
         </div>
       </section>
 
-      <!-- كيف يعمل غرضك قريب -->
+      <!-- كيف يعمل لقطة -->
       <section class="how" id="how-it-works">
+        <h2 class="how__title">كيف تعمل منصة لقطة؟</h2>
         <span class="how__eyebrow">خطوات بسيطة وواضحة</span>
-        <h2 class="how__title">كيف يعمل غرضك قريب؟</h2>
         <p class="how__subtitle">تمتع بتجربة تداول وتأجير آمنة وسريعة مع جيرانك دون عناء الشحن أو المسافات الطويلة</p>
 
-        <ol class="steps">
-          <li class="step" data-aos="fade-up">
-            <div class="step__icon"><x-icon name="search" /><span class="step__num">1</span></div>
-            <h3>تصفح ما حولك</h3>
-            <p>ابحث عن الأغراض المتاحة في حيك أو منطقتك وحدد نوع العملية (شراء، تبادل، أو استئجار).</p>
-          </li>
-          <li class="step" data-aos="fade-up" data-aos-delay="150">
-            <div class="step__icon"><x-icon name="send" /><span class="step__num">2</span></div>
-            <h3>أرسل طلباً</h3>
-            <p>أرسل طلبك للمالك، وبعد قبوله تظهر بيانات التواصل لتحديد موعد الاستلام.</p>
-          </li>
-          <li class="step" data-aos="fade-up" data-aos-delay="300">
-            <div class="step__icon"><x-icon name="check-circle" /><span class="step__num">3</span></div>
-            <h3>استلم وقيّم</h3>
-            <p>عاين الغرض، أتمم العملية بأمان بالقرب منك، وشارك تقييمك للمجتمع المحلي.</p>
-          </li>
-        </ol>
+        <div class="timeline">
+          <div class="timeline__item" data-aos="fade-up">
+            <div class="timeline__icon"><x-icon name="search" /></div>
+            <div class="timeline__content">
+              <h3>تصفح ما حولك</h3>
+              <p>ابحث عن الأغراض المتاحة في حيك أو منطقتك وحدد نوع العملية (شراء، تبادل، أو استئجار).</p>
+            </div>
+          </div>
+          <div class="timeline__item" data-aos="fade-up" data-aos-delay="150">
+            <div class="timeline__icon"><x-icon name="send" /></div>
+            <div class="timeline__content">
+              <h3>أرسل طلباً</h3>
+              <p>أرسل طلبك للمالك، وبعد قبوله تظهر بيانات التواصل لتحديد موعد الاستلام.</p>
+            </div>
+          </div>
+          <div class="timeline__item" data-aos="fade-up" data-aos-delay="300">
+            <div class="timeline__icon"><x-icon name="check-circle" /></div>
+            <div class="timeline__content">
+              <h3>استلم وقيّم</h3>
+              <p>عاين الغرض، أتمم العملية بأمان بالقرب منك، وشارك تقييمك للمجتمع المحلي.</p>
+            </div>
+          </div>
+        </div>
 
         <div class="cta" data-aos="zoom-in">
           <div class="cta__text">
-            <span class="cta__icon"><x-icon name="package" /></span>
+            <span class="cta__icon"><img src="{{ asset('assets/images/items/desk.jpg') }}" alt="غرض من الحي" /></span>
             <div>
               <h3>لديك غرض لا تستخدمه؟</h3>
               <p>شاركه مع جيرانك الآن واكسب دخلاً إضافياً أو بادله بما يفيدك</p>

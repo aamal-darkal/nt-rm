@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="csrf-token" content="{{ csrf_token() }}">
-  <title>@yield('title') - لوحة المشرف - غرضك قريب</title>
+  <title>@yield('title') - لوحة المشرف - لقطة</title>
   <link rel="icon" href="{{ asset('assets/images/logo.png') }}" type="image/png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,7 +28,7 @@
       <a href="{{ route('admin.dashboard') }}" class="admin-brand">
         <img src="{{ asset('assets/images/logo.png') }}" alt="">
         <span>
-          <strong>غرضك قريب</strong>
+          <strong>لقطة</strong>
           <small>لوحة المشرف</small>
         </span>
       </a>
@@ -62,7 +62,7 @@
       <!-- الشريط العلوي -->
       <header class="admin-topbar">
         <button class="icon-btn menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false"><x-icon name="menu" /></button>
-        <span class="admin-topbar__title">منصة إدارة غرضك قريب</span>
+        <span class="admin-topbar__title">منصة إدارة لقطة</span>
         <div class="header-actions">
           <a href="{{ route('notifications.index') }}" class="icon-btn" aria-label="الإشعارات">
             <x-icon name="bell" />

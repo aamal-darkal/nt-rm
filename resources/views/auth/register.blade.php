@@ -15,10 +15,7 @@
 @section('content')
   <main class="auth-page">
     <div class="container">
-      <section class="auth-card">
-        <div class="auth-intro">
-          <div class="auth-intro__logo"><img src="{{ asset('assets/images/logo.png') }}" alt=""></div>
-        </div>
+      <section class="auth-card">        
         <nav class="auth-tabs" aria-label="نوع النموذج">
           <a href="{{ route('login') }}">تسجيل الدخول</a>
           <a href="{{ route('register') }}" class="is-active">إنشاء حساب</a>
@@ -31,7 +28,7 @@
             <label class="form-label" for="reg-name">الاسم الكامل</label>
             <div class="input-wrap">
               <svg class="icon" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"  xmlns="http://www.w3.org/2000/svg"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-              <input type="text" id="reg-name" name="full_name" value="{{ old('full_name') }}" placeholder="مثال: محمد أحمد" autocomplete="name">
+              <input type="text" id="reg-name" name="full_name" value="{{ old('full_name') }}" placeholder="مثال: روضةعلي رجا" autocomplete="name">
             </div>
             <p class="form-error">@error('full_name'){{ $message }}@enderror</p>
           </div>

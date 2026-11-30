@@ -3,7 +3,7 @@
     <div class="container site-header__inner">
       <a href="{{ route('home') }}" class="brand">
         <img src="{{ asset('assets/images/logo.png') }}" alt="">
-        <span>غرضك قريب</span>
+        <span>لقطة</span>
       </a>
 
       <nav class="main-nav" aria-label="القائمة الرئيسية">

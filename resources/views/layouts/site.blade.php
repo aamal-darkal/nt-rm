@@ -9,12 +9,12 @@
   @hasSection('description')
   <meta name="description" content="@yield('description')">
   @endif
-  <title>@yield('title') - غرضك قريب</title>
+  <title>@yield('title') - لقطة</title>
   <link rel="icon" href="{{ asset('assets/images/logo.png') }}" type="image/png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
 
   {{-- ملفات CSS المشتركة --}}
   <link rel="stylesheet" href="{{ asset('assets/css/variables.css') }}">
