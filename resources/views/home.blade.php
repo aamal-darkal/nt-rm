@@ -168,11 +168,11 @@
         <div class="cta" data-aos="zoom-in">
           <div class="cta__text">
             <span class="cta__icon"><img src="{{ asset('assets/images/items/desk.jpg') }}" alt="غرض من الحي" /></span>
-            <div>
+            <div class="mb-5">
               <h3>لديك غرض لا تستخدمه؟</h3>
               <p>شاركه مع جيرانك الآن واكسب دخلاً إضافياً أو بادله بما يفيدك</p>
             </div>
-          </div>
+          </div>          
           <a href="{{ route('items.create') }}" class="btn btn--primary">ابدأ بإضافة غرضك</a>
         </div>
       </section>
