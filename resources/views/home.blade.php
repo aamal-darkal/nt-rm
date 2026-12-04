@@ -51,7 +51,7 @@
           </ul>
         </div>
 
-        <div class="hero__visual" aria-hidden="true">
+        <div class="hero__visual" data-aos="fade-left" data-aos-delay="300" aria-hidden="true">
           <div class="hero__shape hero__shape--olive"></div>
           <div class="hero__shape hero__shape--beige"></div>
           <img class="hero__float hero__float--right" src="{{ asset('assets/images/items/coffee.jpg') }}" alt="">
@@ -68,7 +68,7 @@
           <h2 class="section-title section-title--sm">استكشف حسب التصنيف</h2>
           <a href="{{ route('search') }}" class="link">عرض الكل <x-icon name="chevron-left" /></a>
         </div>
-        <div class="categories">
+        <div class="categories" data-aos="fade-up" data-aos-duration="700">
           @foreach ($categories as $category)
             <a class="category-card" href="{{ route('search', ['category' => $category->id]) }}">
               <span class="category-card__icon">
